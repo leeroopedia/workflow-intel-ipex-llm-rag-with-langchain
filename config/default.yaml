@@ -1,0 +1,30 @@
+# Default configuration for the RAG pipeline
+# Override these values via command-line arguments or by editing this file.
+
+# Document processing
+document:
+  chunk_size: 1000
+  chunk_overlap: 0
+
+# Embedding model
+embedding:
+  # BGE embedding model for semantic search
+  # Recommended: BAAI/bge-large-en-v1.5 or BAAI/bge-base-en-v1.5
+  model_path: "BAAI/bge-large-en-v1.5"
+  device: "xpu"
+  normalize_embeddings: true
+
+# Language model
+llm:
+  # Generative LLM for answer generation
+  # Example: meta-llama/Llama-2-7b-chat-hf
+  model_path: ""  # Required: set this to your model path
+  device: "xpu"
+  temperature: 0
+  max_length: 512
+  trust_remote_code: true
+
+# RAG chain
+chain:
+  prompt_template: "rlm/rag-prompt"
+  default_question: "What is IPEX-LLM?"

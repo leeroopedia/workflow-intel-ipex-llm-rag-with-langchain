@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data and models (potentially large)
+data/*.txt
+data/*.pdf
+models/
+*.bin
+*.safetensors
+*.gguf
+
+# Chroma DB persistence
+chroma_db/
+
+# Logs
+*.log
